@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <meta name="description" content="Bangalore Bakery Since 1962 — Anantapur's heritage bakery. Order cakes, pastries and sweets online via Zomato & Swiggy.">
+  <title>Bangalore Bakery Since 1962 – Anantapur</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- WhatsApp Widget -->
+  <link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════════════ -->
+  <nav>
+    <div class="nav-logo">Bangalore Bakery 1962</div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="nav-order" href="#order">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="badge">⭐ Anantapur's Classic Bakery Since 1962</div>
+      <h1>Bangalore<br><em>Bakery & Sweets</em></h1>
+      <div class="hero-tagline">బెంగుళూరు బేకరి · Serving Anantapur since 1962</div>
+      <div class="hero-pills">
+        <span class="pill">⭐⭐⭐⭐ <strong>4.1 / 5</strong> &nbsp; 2,083 Google Reviews</span>
+        <span class="pill">⏰ <strong>Open till 10:30 PM</strong> Daily</span>
+        <span class="pill">📍 <strong>Clock Tower Circle, Anantapur</strong></span>
+      </div>
+      <div class="hero-services">
+        <span class="svc">🛵 Delivery</span>
+        <span class="svc">🍽️ Dine-in</span>
+        <span class="svc">🚗 Drive-through</span>
+        <span class="svc">📦 No-contact Delivery</span>
+      </div>
+      <div class="hero-cta" id="order">
+        <a class="btn btn-z"
+           href="https://www.zomato.com/anantapur/bangalore-bakery-since-1962-1-anantapur-locality/order"
+           target="_blank">🍽️ Order on Zomato</a>
+        <a class="btn btn-sw"
+           href="https://www.swiggy.com/city/anantapur/1962-bangalore-bakery-and-sweets-adimurthy-nagar-rest1284111?utm_source=GooglePlaceOrder&utm_campaign=GoogleMap&is_retargeting=true&media_source=GooglePlaceOrder"
+           target="_blank">🛵 Order on Swiggy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════
+       STATS BAR
+  ════════════════════════════════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-num">4.1★</div>
+        <div class="stat-lbl">Google Rating</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">2,083</div>
+        <div class="stat-lbl">Total Reviews</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">60+</div>
+        <div class="stat-lbl">Years of Legacy</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">₹150–350</div>
+        <div class="stat-lbl">Price Per Person</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">10+</div>
+        <div class="stat-lbl">Menu Categories</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════
+       MENU
+  ════════════════════════════════════════════════════ -->
+  <section class="menu-sec" id="menu">
+    <div class="wrap">
+      <div class="ctr fade">
+        <div class="tag">Our Menu</div>
+        <h2 class="sh">Everything You're Craving</h2>
+        <p class="sd" style="max-width:500px;margin:0 auto">
+          Cool Cakes, Plum Cakes, Chocolate & Cream Cakes, Pastries, Biscuits, Puffs and more
+          — all baked fresh daily at Bangalore Bakery.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="tabs">
+        <button class="tab on"     onclick="filterMenu('all',this)">All</button>
+        <button class="tab"        onclick="filterMenu('cake',this)">Cakes 🎂</button>
+        <button class="tab"        onclick="filterMenu('pizza',this)">Pizza 🍕</button>
+        <button class="tab"        onclick="filterMenu('burger',this)">Burgers 🍔</button>
+        <button class="tab"        onclick="filterMenu('rice',this)">Fried Rice 🍛</button>
+        <button class="tab"        onclick="filterMenu('snack',this)">Snacks & Rolls 🥐</button>
+        <button class="tab"        onclick="filterMenu('dessert',this)">Desserts 🍰</button>
+        <button class="tab"        onclick="filterMenu('drinks',this)">Drinks 🥤</button>
+      </div>
+
+      <!-- Menu Cards -->
+      <div class="grid">
+
+        <!-- CAKES -->
+        <div class="card on" data-cat="cake">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400&q=80&fit=crop&auto=format"
+               alt="Butter Cream Cake"
+               onerror="this.src='https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Butter Cream Cake</div>
+            <div class="card-desc">Soft sponge layered with rich butter cream frosting — a timeless classic from Bangalore Bakery.</div>
+            <div class="card-foot"><span class="card-price">₹550 / Kg</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="cake">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400&q=80&fit=crop&auto=format"
+               alt="Black Forest Cake"
+               onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Black Forest Cake</div>
+            <div class="card-desc">Rich chocolate sponge with cherries, fresh cream and dark chocolate shavings.</div>
+            <div class="card-foot"><span class="card-price">₹550 / Kg</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="cake">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80&fit=crop&auto=format"
+               alt="Fresh Cream Cake"
+               onerror="this.src='https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Fresh Cream Cake</div>
+            <div class="card-desc">Light and airy fresh cream cake — pineapple, strawberry or vanilla flavour.</div>
+            <div class="card-foot"><span class="card-price">₹550 / Kg</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="cake">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80&fit=crop&auto=format"
+               alt="Special Gateau"
+               onerror="this.src='https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Special Gateau</div>
+            <div class="card-desc">Premium layered gateau with ganache and cream — perfect for weddings and anniversaries.</div>
+            <div class="card-foot"><span class="card-price">₹240 – ₹550</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="cake">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1533134486753-c833f0ed4866?w=400&q=80&fit=crop&auto=format"
+               alt="Cheese Cake"
+               onerror="this.src='https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Cheese Cake</div>
+            <div class="card-desc">Creamy New York style cheesecake with a buttery biscuit base and berry topping.</div>
+            <div class="card-foot"><span class="card-price">₹400 – ₹600</span></div>
+          </div>
+        </div>
+
+        <!-- PIZZA -->
+        <div class="card on" data-cat="pizza">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80&fit=crop&auto=format"
+               alt="Veg Pizza"
+               onerror="this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Veg Cheese Pizza</div>
+            <div class="card-desc">Hand-tossed pizza loaded with fresh vegetables and mozzarella cheese.</div>
+            <div class="card-foot"><span class="card-price">₹120 – ₹220</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="pizza">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80&fit=crop&auto=format"
+               alt="Capsicum Cheese Pizza"
+               onerror="this.src='https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Capsicum Cheese Pizza</div>
+            <div class="card-desc">Tangy tomato sauce base topped with capsicum and double cheese on a crispy crust.</div>
+            <div class="card-foot"><span class="card-price">₹130 – ₹230</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="pizza">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80&fit=crop&auto=format"
+               alt="Chicken Cheese Pizza"
+               onerror="this.src='https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt nv">Non-Veg</span>
+            <div class="card-name">Chicken Cheese Pizza</div>
+            <div class="card-desc">Juicy chicken pieces on rich tomato sauce with extra mozzarella — crowd favourite.</div>
+            <div class="card-foot"><span class="card-price">₹150 – ₹260</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="pizza">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=400&q=80&fit=crop&auto=format"
+               alt="Chicken Tikka Pizza"
+               onerror="this.src='https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt nv">Non-Veg</span>
+            <div class="card-name">Chicken Tikka Pizza</div>
+            <div class="card-desc">Smoky tikka marinated chicken on pizza with mint chutney drizzle and onions.</div>
+            <div class="card-foot"><span class="card-price">₹160 – ₹280</span></div>
+          </div>
+        </div>
+
+        <!-- BURGERS -->
+        <div class="card on" data-cat="burger">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80&fit=crop&auto=format"
+               alt="Paneer Cheese Burger"
+               onerror="this.src='https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Paneer Cheese Burger</div>
+            <div class="card-desc">Crispy paneer patty with cheese, lettuce and our special in-house sauce.</div>
+            <div class="card-foot"><span class="card-price">₹80 – ₹120</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="burger">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&q=80&fit=crop&auto=format"
+               alt="Veg Sandwich"
+               onerror="this.src='https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Veg Sandwich</div>
+            <div class="card-desc">Freshly grilled sandwich loaded with vegetables, cheese and signature spreads.</div>
+            <div class="card-foot"><span class="card-price">₹50 – ₹100</span></div>
+          </div>
+        </div>
+
+        <!-- FRIED RICE & NOODLES -->
+        <div class="card on" data-cat="rice">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&q=80&fit=crop&auto=format"
+               alt="Chicken Fried Rice"
+               onerror="this.src='https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt nv">Non-Veg</span>
+            <div class="card-name">Chicken Fried Rice</div>
+            <div class="card-desc">Wholesome stir-fried rice topped with juicy chicken chunks and grated vegetables.</div>
+            <div class="card-foot"><span class="card-price">₹120 – ₹160</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="rice">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&q=80&fit=crop&auto=format"
+               alt="Gobi Fried Rice"
+               onerror="this.src='https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Gobi Fried Rice</div>
+            <div class="card-desc">Aromatic fried rice with crispy cauliflower, vegetables and soy-ginger sauce.</div>
+            <div class="card-foot"><span class="card-price">₹100 – ₹140</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="rice">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&q=80&fit=crop&auto=format"
+               alt="Gobi Noodles"
+               onerror="this.src='https://images.unsplash.com/photo-1585032226651-759b368d7246?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Gobi Noodles</div>
+            <div class="card-desc">Tossed noodles with crispy gobi, fresh vegetables and tangy Indo-Chinese sauces.</div>
+            <div class="card-foot"><span class="card-price">₹100 – ₹140</span></div>
+          </div>
+        </div>
+
+        <!-- SNACKS -->
+        <div class="card on" data-cat="snack">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&q=80&fit=crop&auto=format"
+               alt="Veg Puff"
+               onerror="this.src='https://images.unsplash.com/photo-1617196034183-421b4040ed20?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Veg Puff</div>
+            <div class="card-desc">Crispy flaky pastry with spiced paneer and vegetable filling — best enjoyed hot.</div>
+            <div class="card-foot"><span class="card-price">₹20 – ₹35</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="snack">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1626132647523-68b23eb11f98?w=400&q=80&fit=crop&auto=format"
+               alt="Paneer Tikka Roll"
+               onerror="this.src='https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Paneer Tikka Roll (Frankie)</div>
+            <div class="card-desc">Smoky paneer tikka wrapped in a soft roti with chutneys and crispy onions.</div>
+            <div class="card-foot"><span class="card-price">₹80 – ₹100</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="snack">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=400&q=80&fit=crop&auto=format"
+               alt="Chicken Garlic Cheese Roll"
+               onerror="this.src='https://images.unsplash.com/photo-1626132647523-68b23eb11f98?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt nv">Non-Veg</span>
+            <div class="card-name">Chicken Garlic Cheese Roll</div>
+            <div class="card-desc">Juicy chicken strips, garlic mayo and melted cheese rolled in fresh bread.</div>
+            <div class="card-foot"><span class="card-price">₹100 – ₹130</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="snack">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400&q=80&fit=crop&auto=format"
+               alt="Samosa"
+               onerror="this.src='https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Samosa</div>
+            <div class="card-desc">Crispy pastry pockets filled with spiced potatoes — a timeless tea-time snack.</div>
+            <div class="card-foot"><span class="card-price">₹15 – ₹25</span></div>
+          </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="card on" data-cat="dessert">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400&q=80&fit=crop&auto=format"
+               alt="Fresh Cream Pastry"
+               onerror="this.src='https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Fresh Cream Pastry</div>
+            <div class="card-desc">Individual pastry slices topped with whipped cream and seasonal fruit garnish.</div>
+            <div class="card-foot"><span class="card-price">₹40 – ₹80</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="dessert">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=400&q=80&fit=crop&auto=format"
+               alt="Love Chocolate Box"
+               onerror="this.src='https://images.unsplash.com/photo-1548907040-4baa42d10919?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Love Chocolate Box</div>
+            <div class="card-desc">A beautiful assorted chocolate gift box — perfect for any occasion or loved one.</div>
+            <div class="card-foot"><span class="card-price">₹200 – ₹400</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="dessert">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80&fit=crop&auto=format"
+               alt="Pudding"
+               onerror="this.src='https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Pudding</div>
+            <div class="card-desc">Silky smooth cold pudding in caramel and chocolate — a Bangalore Bakery favourite dessert.</div>
+            <div class="card-foot"><span class="card-price">₹60 – ₹100</span></div>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="card on" data-cat="drinks">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&q=80&fit=crop&auto=format"
+               alt="Ice Cream"
+               onerror="this.src='https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Ice Cream – Scoop & Tub</div>
+            <div class="card-desc">Single and double scoops or take-home tubs in multiple refreshing flavours.</div>
+            <div class="card-foot"><span class="card-price">₹30 – ₹300</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="drinks">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&q=80&fit=crop&auto=format"
+               alt="Fresh Juices"
+               onerror="this.src='https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Fresh Juices</div>
+            <div class="card-desc">Varieties of fresh fruit juices — cold and refreshing for Anantapur's hot days.</div>
+            <div class="card-foot"><span class="card-price">₹40 – ₹80</span></div>
+          </div>
+        </div>
+
+        <div class="card on" data-cat="drinks">
+          <img class="card-img"
+               src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=80&fit=crop&auto=format"
+               alt="Milkshakes"
+               onerror="this.src='https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=400&q=80&fit=crop&auto=format'">
+          <div class="card-body">
+            <span class="vt v">Veg</span>
+            <div class="card-name">Milkshakes & Beverages</div>
+            <div class="card-desc">Thick strawberry milkshakes, cool drinks and other chilled beverages to cool you down.</div>
+            <div class="card-foot"><span class="card-price">₹60 – ₹120</span></div>
+          </div>
+        </div>
+
+      </div><!-- /.grid -->
+    </div><!-- /.wrap -->
+  </section>
+
+  <!-- ════════════════════════════════════════════════════
+       REVIEWS
+  ════════════════════════════════════════════════════ -->
+  <section class="reviews-sec" id="reviews">
+    <div class="wrap">
+      <div class="ctr fade">
+        <div class="tag">Customer Reviews</div>
+        <h2 class="sh">What Anantapur Says</h2>
+        <p class="sd" style="max-width:480px;margin:0 auto">
+          2,083 Google reviews · Loved by families and foodies across Anantapur since 1962.
+        </p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade">
+          <div class="rv-stars">★★★★★</div>
+          <div class="rv-text">"Bread quality is very good, and the biscuits, sweets and cakes are top notch. Been coming here for years — this is truly Anantapur's heritage bakery!"</div>
+          <div class="rv-author">Google Review · Anantapur</div>
+        </div>
+        <div class="review-card fade">
+          <div class="rv-stars">★★★★★</div>
+          <div class="rv-text">"Serving people properly — best service. The staff is helpful and the shop is always clean and well-stocked. A must-visit bakery in the city."</div>
+          <div class="rv-author">Google Review · Verified Customer</div>
+        </div>
+        <div class="review-card fade">
+          <div class="rv-stars">★★★★☆</div>
+          <div class="rv-text">"Tasty pastries and egg rolls are yummy! The Cool Cake here is legendary. This place has been a favourite since my childhood — never disappoints."</div>
+          <div class="rv-author">Sri · Local Guide · 26 reviews</div>
+        </div>
+        <div class="review-card fade">
+          <div class="rv-stars">★★★★☆</div>
+          <div class="rv-text">"The Plum Cake and Dark Chocolate Pastry are absolutely delicious. Located right at Clock Tower Circle so very easy to find. Great for gifting too."</div>
+          <div class="rv-author">Sunil Makam · Local Guide · 78 reviews</div>
+        </div>
+        <div class="review-card fade">
+          <div class="rv-stars">★★★★☆</div>
+          <div class="rv-text">"One of the oldest and most trusted bakeries in Anantapur. The Pineapple Cake and Butterscotch Cake are my personal favourites. Highly recommended!"</div>
+          <div class="rv-author">Google Review · Anantapur</div>
+        </div>
+        <div class="review-card fade">
+          <div class="rv-stars">★★★★★</div>
+          <div class="rv-text">"Celebrating birthdays with Bangalore Bakery's custom cakes has been a tradition for our family for decades. The Black Current Cake is simply unbeatable!"</div>
+          <div class="rv-author">Google Review · Anantapur</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════
+       GALLERY
+  ════════════════════════════════════════════════════ -->
+  <section class="gallery-sec" id="gallery">
+    <div class="wrap">
+      <div class="ctr fade">
+        <div class="tag">Photos & Gallery</div>
+        <h2 class="sh">Fresh From Our Kitchen</h2>
+        <p class="sd" style="max-width:420px;margin:0 auto">
+          A glimpse of the cakes, pastries and baked goods at Bangalore Bakery Since 1962, Anantapur.
+        </p>
+      </div>
+      <div class="photo-grid">
+        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400&q=80&fit=crop&auto=format"
+             alt="Cream Cake" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400&q=80&fit=crop&auto=format"
+             alt="Chocolate Cake" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400&q=80&fit=crop&auto=format"
+             alt="Fresh Pastry" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=400&q=80&fit=crop&auto=format"
+             alt="Chocolates and Sweets" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1548907040-4baa42d10919?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80&fit=crop&auto=format"
+             alt="Pineapple Cake" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&q=80&fit=crop&auto=format"
+             alt="Ice Cream" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80&fit=crop&auto=format"
+             alt="Bakery Sweets" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80&fit=crop&auto=format'">
+        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=80&fit=crop&auto=format"
+             alt="Milkshake" loading="lazy"
+             onerror="this.src='https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&q=80&fit=crop&auto=format'">
+      </div>
+      <p style="text-align:center;color:rgba(200,134,10,.5);font-size:.78rem;margin-top:1.25rem">
+        📸 Food photos shown above — actual store photos can be added anytime
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════
+       ABOUT
+  ════════════════════════════════════════════════════ -->
+  <section class="about-sec" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="fade">
+          <div class="tag">About Us</div>
+          <h2 class="sh">Anantapur's Heritage Bakery Since 1962</h2>
+          <p class="sd">
+            Bangalore Bakery Since 1962 (బెంగుళూరు బేకరి) is located at Clock Tower Circle,
+            Subash Road, opposite M.R.O, Adimurthy Nagar, Gulzarpet, Anantapur. We serve freshly
+            baked cakes, cool cakes, plum cakes, pastries, biscuits, sweets and puffs — crafted
+            with 60+ years of baking tradition.
+          </p>
+          <p class="sd" style="margin-top:.75rem">
+            With 2,083+ Google reviews and a 4.1 rating, we are Anantapur's most trusted bakery
+            for generations of families, celebration cakes and everyday baked treats.
+          </p>
+          <ul class="info-list">
+            <li>📍 <div><strong>Address:</strong> Dr No.8/75, Clock Tower Circle, Subash Rd, opp. M.R.O, Adimurthy Nagar, Gulzarpet, Anantapur – 515001</div></li>
+            <li>📞 <div><strong>Phone:</strong> +91 92468 67578</div></li>
+            <li>⏰ <div><strong>Hours:</strong> Open Daily · Closes 10:30 PM</div></li>
+            <li>💳 <div><strong>Payments:</strong> Cash & Online Payment Accepted</div></li>
+            <li>🚀 <div><strong>Delivery:</strong> Zomato & Swiggy Available</div></li>
+            <li>💰 <div><strong>Price Range:</strong> ₹150 – ₹350 per person</div></li>
+          </ul>
+        </div>
+        <div class="about-card fade">
+          <div class="about-icon">🎂</div>
+          <div class="about-q">
+            "Every cake is a memory, every bite a tradition. Baking Anantapur's happiness
+            for over six decades — with love, from our oven to your home."
+          </div>
+          <div class="services-row">
+            <span class="svc-badge">🛵 Home Delivery</span>
+            <span class="svc-badge">🍽️ Dine-in</span>
+            <span class="svc-badge">🚗 Drive-through</span>
+            <span class="svc-badge">📦 No-contact Delivery</span>
+            <span class="svc-badge">🎂 Custom Cakes</span>
+            <span class="svc-badge">🎁 Gift Boxes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════
+       CONTACT
+  ════════════════════════════════════════════════════ -->
+  <section class="contact-sec" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="fade">
+          <div class="tag">Find Us</div>
+          <h2 class="sh">Visit or Order Today</h2>
+          <p class="sd" style="margin-bottom:1.5rem;color:#C8B090">
+            Walk in to our store at Clock Tower Circle, Anantapur or order online through Zomato &amp; Swiggy.
+          </p>
+          <div class="ci">
+            <div class="ci-icon">📍</div>
+            <div>
+              <div class="ci-lbl">Address</div>
+              <div class="ci-val">Dr No.8/75, Clock Tower Circle, Subash Rd, opp. M.R.O, Adimurthy Nagar, Gulzarpet, Anantapur – 515001</div>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📞</div>
+            <div>
+              <div class="ci-lbl">Phone</div>
+              <div class="ci-val"><a href="tel:+919246867578">+91 92468 67578</a></div>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">⏰</div>
+            <div>
+              <div class="ci-lbl">Open Hours</div>
+              <div class="ci-val">Open Daily · Closes 10:30 PM</div>
+            </div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">🚀</div>
+            <div>
+              <div class="ci-lbl">Order Online</div>
+              <div class="ci-val">Zomato · Swiggy · Takeaway · Dine-in</div>
+            </div>
+          </div>
+          <div class="cta-btns">
+            <a class="btn btn-wa2" href="https://wa.me/919246867578" target="_blank">💬 Chat on WhatsApp</a>
+            <a class="btn btn-z"
+               href="https://www.zomato.com/anantapur/bangalore-bakery-since-1962-1-anantapur-locality/order"
+               target="_blank">🍽️ Order on Zomato</a>
+            <a class="btn btn-sw"
+               href="https://www.swiggy.com/city/anantapur/1962-bangalore-bakery-and-sweets-adimurthy-nagar-rest1284111?utm_source=GooglePlaceOrder&utm_campaign=GoogleMap&is_retargeting=true&media_source=GooglePlaceOrder"
+               target="_blank">🛵 Order on Swiggy</a>
+          </div>
+        </div>
+        <div class="map-frame fade">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3841.23!2d77.5952!3d14.6819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb14b3e4d7b2f4f%3A0x1a2b3c4d5e6f7890!2sBangalore%20Bakery%20Since%201962!5e0!3m2!1sen!2sin!4v1712345678"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-caption">
+            <strong>Bangalore Bakery Since 1962</strong><br>
+            Clock Tower Circle, Subash Rd, opp. M.R.O, Adimurthy Nagar, Gulzarpet, Anantapur – 515001
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════ -->
+  <footer>
+    <p>&copy; 2025 <strong>Bangalore Bakery Since 1962</strong> · Clock Tower Circle, Subash Road, Anantapur, Andhra Pradesh 515001</p>
+    <p style="margin-top:.4rem;font-size:.75rem;opacity:.55">📞 +91 92468 67578 &nbsp;·&nbsp; Open Daily · Closes 10:30 PM</p>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+  ════════════════════════════════════════════════════ -->
+  <a id="wa-float"
+     href="https://wa.me/919246867578?text=Hi%20Bangalore%20Bakery!%20I%20have%20a%20query."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="#fff">
+      <path d="M16 2C8.268 2 2 8.268 2 16c0 2.49.651 4.826 1.787 6.853L2 30l7.338-1.762A13.94 13.94 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.6a11.55 11.55 0 0 1-5.875-1.6l-.42-.25-4.354 1.046 1.074-4.243-.275-.436A11.543 11.543 0 0 1 4.4 16C4.4 9.593 9.593 4.4 16 4.4c6.406 0 11.6 5.193 11.6 11.6 0 6.406-5.194 11.6-11.6 11.6zm6.354-8.692c-.348-.174-2.06-1.016-2.38-1.132-.32-.116-.552-.174-.784.174-.232.348-.9 1.132-1.104 1.364-.204.232-.406.26-.754.086-.348-.174-1.47-.542-2.8-1.727-1.033-.922-1.73-2.06-1.933-2.408-.204-.348-.022-.536.153-.71.158-.156.348-.406.522-.61.174-.203.232-.347.348-.58.116-.231.058-.434-.029-.608-.087-.174-.784-1.89-1.074-2.587-.282-.68-.57-.587-.784-.598l-.668-.012c-.232 0-.608.087-.926.434-.319.347-1.218 1.19-1.218 2.9s1.247 3.365 1.42 3.597c.174.232 2.454 3.747 5.946 5.254.832.358 1.48.572 1.986.732.834.265 1.594.228 2.194.138.669-.1 2.06-.843 2.35-1.657.29-.813.29-1.51.204-1.657-.085-.145-.317-.232-.665-.406z"/>
+    </svg>
+    <span class="wa-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
